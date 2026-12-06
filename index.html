@@ -6,18 +6,15 @@
   <title>THE WEDDING GOSSIP — Editorial Wedding Photography & Cinema</title>
   <meta name="description" content="Luxury Swiss-inspired editorial wedding photography, pre-wedding shoots, engagements, and maternity films by The Wedding Gossip." />
 
-  <!-- Open Graph Meta Tags (For Instagram & WhatsApp Link Previews) -->
   <meta property="og:title" content="THE WEDDING GOSSIP — Editorial Wedding Photography & Cinema" />
   <meta property="og:description" content="Timeless weddings, pre-weddings, engagements, and maternity stories crafted with editorial precision." />
   <meta property="og:image" content="images/hero-cover.webp" />
   <meta property="og:type" content="website" />
 
-  <!-- Google Fonts: Cormorant Garamond & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -91,7 +88,6 @@
         </span>
       </a>
 
-      <!-- Desktop Menu -->
       <nav class="hidden lg:flex items-center gap-10">
         <a href="#portfolio" class="swiss-label text-charcoal hover:text-maroon transition">01 / Portfolio</a>
         <a href="#films" class="swiss-label text-charcoal hover:text-maroon transition">02 / Cinema</a>
@@ -100,7 +96,6 @@
         <a href="#about" class="swiss-label text-charcoal hover:text-maroon transition">05 / Studio</a>
       </nav>
 
-      <!-- Desktop CTA & Mobile Menu Toggle -->
       <div class="flex items-center gap-3">
         <a href="#inquire" class="hidden sm:inline-flex items-center gap-2 bg-maroon hover:bg-maroon-dark text-ivory swiss-label px-5 py-3 transition">
           Check Availability
@@ -114,7 +109,6 @@
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
     <div id="mobile-menu" class="hidden lg:hidden bg-ivory border-b border-gridline px-6 py-6 space-y-4">
       <a href="#portfolio" class="block swiss-label py-2 border-b border-gridline/60">01 / Portfolio</a>
       <a href="#films" class="block swiss-label py-2 border-b border-gridline/60">02 / Cinema & Reels</a>
@@ -173,7 +167,6 @@
         </div>
       </div>
 
-      <!-- Right Hero Image Frame (Replace images/hero-cover.webp with your best vertical shot) -->
       <div class="lg:col-span-6 relative bg-ivory-alt overflow-hidden min-h-[420px] sm:min-h-[580px] lg:min-h-[720px] group">
         <img
           src="images/hero-cover.webp"
@@ -199,6 +192,7 @@
         <div>
           <span class="swiss-label text-maroon">01 / CURATED ARCHIVE</span>
           <h2 class="font-serif text-3xl sm:text-5xl mt-2 text-charcoal">Selected Visual Stories</h2>
+          <p class="text-xs text-neutral-500 mt-2">Click any story cover to open the complete multi-photo editorial gallery.</p>
         </div>
 
         <div class="flex flex-wrap gap-2" id="portfolio-filters">
@@ -220,127 +214,8 @@
         </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3" id="portfolio-grid">
-        <!-- Item 1 -->
-        <article data-category="wedding" onclick="openLightbox('Rhea & Siddharth', 'Royal Palace Wedding • Jaipur', this.querySelector('img').src)" class="portfolio-item cursor-pointer group border-b md:border-r border-gridline p-6 sm:p-8 flex flex-col justify-between bg-ivory hover:bg-ivory-alt/60 transition">
-          <div>
-            <div class="flex justify-between items-center mb-4">
-              <span class="swiss-label text-maroon">01 • WEDDING</span>
-              <span class="swiss-label text-neutral-400">JAIPUR</span>
-            </div>
-            <div class="aspect-[4/5] overflow-hidden bg-neutral-200">
-              <img src="images/wedding-1.webp" onerror="this.src='https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=80'" alt="Rhea & Siddharth Wedding" class="w-full h-full object-cover img-zoom" loading="lazy" />
-            </div>
-          </div>
-          <div class="mt-5 pt-4 border-t border-gridline flex items-center justify-between">
-            <div>
-              <h3 class="font-serif text-2xl text-charcoal">Rhea & Siddharth</h3>
-              <p class="text-xs text-neutral-500 mt-0.5">Three-day heritage celebration</p>
-            </div>
-            <span class="swiss-label text-maroon group-hover:translate-x-1 transition">View ↗</span>
-          </div>
-        </article>
-
-        <!-- Item 2 -->
-        <article data-category="prewedding" onclick="openLightbox('Meera & Kabir', 'Editorial Pre-Wedding • Hampi', this.querySelector('img').src)" class="portfolio-item cursor-pointer group border-b lg:border-r border-gridline p-6 sm:p-8 flex flex-col justify-between bg-ivory hover:bg-ivory-alt/60 transition">
-          <div>
-            <div class="flex justify-between items-center mb-4">
-              <span class="swiss-label text-maroon">02 • PRE-WEDDING</span>
-              <span class="swiss-label text-neutral-400">HAMPI</span>
-            </div>
-            <div class="aspect-[4/5] overflow-hidden bg-neutral-200">
-              <img src="images/prewedding-1.webp" onerror="this.src='https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80'" alt="Meera & Kabir Pre-Wedding" class="w-full h-full object-cover img-zoom" loading="lazy" />
-            </div>
-          </div>
-          <div class="mt-5 pt-4 border-t border-gridline flex items-center justify-between">
-            <div>
-              <h3 class="font-serif text-2xl text-charcoal">Meera & Kabir</h3>
-              <p class="text-xs text-neutral-500 mt-0.5">Golden hour architectural editorial</p>
-            </div>
-            <span class="swiss-label text-maroon group-hover:translate-x-1 transition">View ↗</span>
-          </div>
-        </article>
-
-        <!-- Item 3 -->
-        <article data-category="engagement" onclick="openLightbox('Tara & Dev', 'Intimate Engagement • Bengaluru', this.querySelector('img').src)" class="portfolio-item cursor-pointer group border-b md:border-r lg:border-r-0 border-gridline p-6 sm:p-8 flex flex-col justify-between bg-ivory hover:bg-ivory-alt/60 transition">
-          <div>
-            <div class="flex justify-between items-center mb-4">
-              <span class="swiss-label text-maroon">03 • ENGAGEMENT</span>
-              <span class="swiss-label text-neutral-400">BENGALURU</span>
-            </div>
-            <div class="aspect-[4/5] overflow-hidden bg-neutral-200">
-              <img src="images/engagement-1.webp" onerror="this.src='https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80'" alt="Tara & Dev Engagement" class="w-full h-full object-cover img-zoom" loading="lazy" />
-            </div>
-          </div>
-          <div class="mt-5 pt-4 border-t border-gridline flex items-center justify-between">
-            <div>
-              <h3 class="font-serif text-2xl text-charcoal">Tara & Dev</h3>
-              <p class="text-xs text-neutral-500 mt-0.5">Candlelit courtyard ring ceremony</p>
-            </div>
-            <span class="swiss-label text-maroon group-hover:translate-x-1 transition">View ↗</span>
-          </div>
-        </article>
-
-        <!-- Item 4 -->
-        <article data-category="maternity" onclick="openLightbox('Nandini & Arjun', 'Maternity Editorial • Coorg', this.querySelector('img').src)" class="portfolio-item cursor-pointer group border-b lg:border-b-0 lg:border-r border-gridline p-6 sm:p-8 flex flex-col justify-between bg-ivory hover:bg-ivory-alt/60 transition">
-          <div>
-            <div class="flex justify-between items-center mb-4">
-              <span class="swiss-label text-maroon">04 • MATERNITY</span>
-              <span class="swiss-label text-neutral-400">COORG</span>
-            </div>
-            <div class="aspect-[4/5] overflow-hidden bg-neutral-200">
-              <img src="images/maternity-1.webp" onerror="this.src='https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=900&q=80'" alt="Nandini & Arjun Maternity Shoot" class="w-full h-full object-cover img-zoom" loading="lazy" />
-            </div>
-          </div>
-          <div class="mt-5 pt-4 border-t border-gridline flex items-center justify-between">
-            <div>
-              <h3 class="font-serif text-2xl text-charcoal">Nandini & Arjun</h3>
-              <p class="text-xs text-neutral-500 mt-0.5">Misty estate motherhood portraits</p>
-            </div>
-            <span class="swiss-label text-maroon group-hover:translate-x-1 transition">View ↗</span>
-          </div>
-        </article>
-
-        <!-- Item 5 -->
-        <article data-category="wedding" onclick="openLightbox('Diya & Rohan', 'South Indian Temple Wedding • Chennai', this.querySelector('img').src)" class="portfolio-item cursor-pointer group border-b md:border-b-0 md:border-r border-gridline p-6 sm:p-8 flex flex-col justify-between bg-ivory hover:bg-ivory-alt/60 transition">
-          <div>
-            <div class="flex justify-between items-center mb-4">
-              <span class="swiss-label text-maroon">05 • WEDDING</span>
-              <span class="swiss-label text-neutral-400">CHENNAI</span>
-            </div>
-            <div class="aspect-[4/5] overflow-hidden bg-neutral-200">
-              <img src="images/wedding-2.webp" onerror="this.src='https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=900&q=80'" alt="Diya & Rohan Muhurtham" class="w-full h-full object-cover img-zoom" loading="lazy" />
-            </div>
-          </div>
-          <div class="mt-5 pt-4 border-t border-gridline flex items-center justify-between">
-            <div>
-              <h3 class="font-serif text-2xl text-charcoal">Diya & Rohan</h3>
-              <p class="text-xs text-neutral-500 mt-0.5">Sacred dawn muhurtham & silk traditions</p>
-            </div>
-            <span class="swiss-label text-maroon group-hover:translate-x-1 transition">View ↗</span>
-          </div>
-        </article>
-
-        <!-- Item 6 -->
-        <article data-category="prewedding" onclick="openLightbox('Kavya & Nikhil', 'Post-Wedding Coastal Story • Goa', this.querySelector('img').src)" class="portfolio-item cursor-pointer group p-6 sm:p-8 flex flex-col justify-between bg-ivory hover:bg-ivory-alt/60 transition">
-          <div>
-            <div class="flex justify-between items-center mb-4">
-              <span class="swiss-label text-maroon">06 • POST-WEDDING</span>
-              <span class="swiss-label text-neutral-400">GOA</span>
-            </div>
-            <div class="aspect-[4/5] overflow-hidden bg-neutral-200">
-              <img src="images/postwedding-1.webp" onerror="this.src='https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=900&q=80'" alt="Kavya & Nikhil Post Wedding" class="w-full h-full object-cover img-zoom" loading="lazy" />
-            </div>
-          </div>
-          <div class="mt-5 pt-4 border-t border-gridline flex items-center justify-between">
-            <div>
-              <h3 class="font-serif text-2xl text-charcoal">Kavya & Nikhil</h3>
-              <p class="text-xs text-neutral-500 mt-0.5">Slow-living coastal editorial after vows</p>
-            </div>
-            <span class="swiss-label text-maroon group-hover:translate-x-1 transition">View ↗</span>
-          </div>
-        </article>
-      </div>
+      <!-- Cards rendered dynamically from STORIES_DATA in JS so each opens a full story page -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3" id="portfolio-grid"></div>
     </div>
   </section>
 
@@ -358,7 +233,6 @@
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12">
-        <!-- Main Featured Film (Replace YouTube Embed URL with your video) -->
         <div class="lg:col-span-8 p-6 sm:p-12 border-b lg:border-b-0 lg:border-r border-neutral-800">
           <div class="relative aspect-video bg-neutral-900 overflow-hidden group cursor-pointer border border-neutral-800" onclick="openVideoModal('Aarav & Meera — Official Wedding Trailer', 'https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1')">
             <img src="images/film-main-cover.webp" onerror="this.src='https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1400&q=85'" alt="Featured Wedding Film" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-700" />
@@ -380,7 +254,6 @@
           </div>
         </div>
 
-        <!-- Secondary Reels -->
         <div class="lg:col-span-4 divide-y divide-neutral-800 flex flex-col justify-between">
           <div class="p-6 sm:p-8 hover:bg-neutral-900/70 transition cursor-pointer group" onclick="openVideoModal('Sangeet Night Teaser — Rhea & Sid', 'https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1')">
             <div class="flex gap-4 items-center">
@@ -568,7 +441,7 @@
     </div>
   </section>
 
-  <!-- 06 / HIGH-CONVERTING LEAD & INQUIRY FORM (WEB3FORMS + WHATSAPP READY) -->
+  <!-- 06 / HIGH-CONVERTING LEAD & INQUIRY FORM (GOOGLE SHEETS + EMAIL NOTIFICATIONS) -->
   <section id="inquire" class="bg-maroon text-ivory">
     <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12">
       <div class="lg:col-span-5 p-6 sm:p-12 lg:p-16 border-b lg:border-b-0 lg:border-r border-ivory/20 flex flex-col justify-between">
@@ -599,24 +472,17 @@
       </div>
 
       <div class="lg:col-span-7 p-6 sm:p-12 lg:p-16 bg-ivory text-charcoal">
-        <form id="lead-form" action="https://api.web3forms.com/submit" method="POST" class="space-y-6">
-          <!-- STEP 1: Paste your free Web3Forms Access Key below -->
-          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY_HERE" />
-          <input type="hidden" name="subject" value="New Website Lead — The Wedding Gossip" />
-          <input type="hidden" name="from_name" value="The Wedding Gossip Website" />
-          <!-- Honeypot spam protection -->
-          <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
-
+        <form id="lead-form" class="space-y-6">
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div>
               <label for="coupleName" class="swiss-label block mb-2 text-charcoal">Couple's Names *</label>
-              <input type="text" id="coupleName" name="Couple_Names" required placeholder="e.g., Aarav & Meera"
+              <input type="text" id="coupleName" name="coupleName" required placeholder="e.g., Aarav & Meera"
                 class="w-full bg-transparent border border-gridline focus:border-maroon px-4 py-3.5 text-sm outline-none transition" />
             </div>
 
             <div>
               <label for="phone" class="swiss-label block mb-2 text-charcoal">WhatsApp / Phone Number *</label>
-              <input type="tel" id="phone" name="WhatsApp_Number" required placeholder="+91 98XXX XXXXX"
+              <input type="tel" id="phone" name="phone" required placeholder="+91 98XXX XXXXX"
                 class="w-full bg-transparent border border-gridline focus:border-maroon px-4 py-3.5 text-sm outline-none transition" />
             </div>
           </div>
@@ -624,7 +490,7 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div>
               <label for="eventType" class="swiss-label block mb-2 text-charcoal">Type of Shoot / Event *</label>
-              <select id="eventType" name="Event_Type" required
+              <select id="eventType" name="eventType" required
                 class="w-full bg-ivory border border-gridline focus:border-maroon px-4 py-3.5 text-sm outline-none transition">
                 <option value="Full Wedding Photography & Films">Full Wedding Photography & Films</option>
                 <option value="Pre-Wedding / Post-Wedding Shoot">Pre-Wedding / Post-Wedding Shoot</option>
@@ -636,20 +502,20 @@
 
             <div>
               <label for="eventDate" class="swiss-label block mb-2 text-charcoal">Event Dates (or Month/Year) *</label>
-              <input type="text" id="eventDate" name="Event_Dates" required placeholder="e.g., 14–16 Feb 2027"
+              <input type="text" id="eventDate" name="eventDate" required placeholder="e.g., 14–16 Feb 2027"
                 class="w-full bg-transparent border border-gridline focus:border-maroon px-4 py-3.5 text-sm outline-none transition" />
             </div>
           </div>
 
           <div>
             <label for="location" class="swiss-label block mb-2 text-charcoal">Event City & Venue *</label>
-            <input type="text" id="location" name="Location_Venue" required placeholder="e.g., Bengaluru / Goa / Udaipur"
+            <input type="text" id="location" name="location" required placeholder="e.g., Bengaluru / Goa / Udaipur"
               class="w-full bg-transparent border border-gridline focus:border-maroon px-4 py-3.5 text-sm outline-none transition" />
           </div>
 
           <div>
             <label for="notes" class="swiss-label block mb-2 text-charcoal">Tell Us About Your Celebration (Optional)</label>
-            <textarea id="notes" name="Message" rows="3" placeholder="Share guest count, rituals, or your Instagram handle..."
+            <textarea id="notes" name="notes" rows="3" placeholder="Share guest count, rituals, or your Instagram handle..."
               class="w-full bg-transparent border border-gridline focus:border-maroon px-4 py-3 text-sm outline-none transition"></textarea>
           </div>
 
@@ -686,18 +552,61 @@
     </div>
   </footer>
 
-  <!-- LIGHTBOX MODAL -->
-  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8" onclick="closeLightbox()">
-    <div class="max-w-4xl w-full bg-ivory text-charcoal border border-gridline overflow-hidden" onclick="event.stopPropagation()">
-      <div class="flex items-center justify-between px-6 py-4 border-b border-gridline">
-        <div>
-          <h3 id="lb-title" class="font-serif text-2xl"></h3>
-          <p id="lb-sub" class="swiss-label text-[10px] text-maroon"></p>
-        </div>
-        <button onclick="closeLightbox()" class="swiss-label border border-gridline px-3 py-1.5 hover:bg-maroon hover:text-ivory transition">Close ✕</button>
+  <!-- FULL-SCREEN PORTFOLIO EDITORIAL STORY PAGE MODAL -->
+  <div id="story-page-modal" class="fixed inset-0 z-50 hidden bg-ivory overflow-y-auto">
+    <!-- Sticky Top Bar inside Story Page -->
+    <div class="sticky top-0 z-10 bg-ivory/95 backdrop-blur-md border-b border-gridline px-4 sm:px-10 h-16 flex items-center justify-between">
+      <button onclick="closeStoryPage()" class="swiss-label text-charcoal hover:text-maroon flex items-center gap-2 cursor-pointer">
+        <span>←</span> Back to All Stories
+      </button>
+      <span id="sp-tag" class="swiss-label text-maroon hidden sm:inline-block"></span>
+      <div class="flex items-center gap-3">
+        <a href="#inquire" onclick="closeStoryPage()" class="bg-maroon text-ivory swiss-label px-4 py-2 text-[10px]">
+          Book Similar Shoot ↗
+        </a>
+        <button onclick="closeStoryPage()" aria-label="Close Story" class="border border-gridline px-3 py-1.5 swiss-label hover:bg-charcoal hover:text-ivory transition cursor-pointer">
+          ✕
+        </button>
       </div>
-      <div class="max-h-[75vh] overflow-hidden bg-black flex items-center justify-center">
-        <img id="lb-img" src="" alt="Portfolio Preview" class="max-h-[75vh] w-auto object-contain" />
+    </div>
+
+    <!-- Story Editorial Content -->
+    <div class="max-w-[1280px] mx-auto px-4 sm:px-10 py-10 sm:py-16">
+      <!-- Editorial Title Header -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pb-10 border-b border-gridline">
+        <div class="lg:col-span-7">
+          <p id="sp-meta" class="swiss-label text-maroon"></p>
+          <h2 id="sp-title" class="font-serif text-4xl sm:text-6xl mt-3 text-charcoal leading-tight"></h2>
+        </div>
+        <div class="lg:col-span-5 flex flex-col justify-end">
+          <p id="sp-desc" class="text-neutral-600 font-light leading-relaxed text-base"></p>
+          <div class="grid grid-cols-2 gap-4 mt-6 pt-4 border-t border-gridline">
+            <div>
+              <span class="swiss-label text-[10px] text-neutral-400 block">LOCATION</span>
+              <span id="sp-location" class="text-sm font-medium text-charcoal"></span>
+            </div>
+            <div>
+              <span class="swiss-label text-[10px] text-neutral-400 block">FORMAT</span>
+              <span id="sp-format" class="text-sm font-medium text-charcoal"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Multi-Visual Story Gallery Grid -->
+      <div id="sp-gallery" class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8"></div>
+
+      <!-- Story Footer Navigation (Prev / Next Story) -->
+      <div class="mt-16 pt-8 border-t border-gridline flex flex-col sm:flex-row items-center justify-between gap-4">
+        <button onclick="navigateStory(-1)" class="w-full sm:w-auto border border-charcoal hover:bg-charcoal hover:text-ivory swiss-label px-6 py-3.5 transition cursor-pointer">
+          ← Previous Visual Story
+        </button>
+        <a href="#inquire" onclick="closeStoryPage()" class="w-full sm:w-auto text-center bg-maroon hover:bg-maroon-dark text-ivory swiss-label px-8 py-4 transition">
+          Inquire For Your Celebration ↗
+        </a>
+        <button onclick="navigateStory(1)" class="w-full sm:w-auto border border-charcoal hover:bg-charcoal hover:text-ivory swiss-label px-6 py-3.5 transition cursor-pointer">
+          Next Visual Story →
+        </button>
       </div>
     </div>
   </div>
@@ -707,7 +616,7 @@
     <div class="max-w-5xl w-full bg-obsidian border border-neutral-800" onclick="event.stopPropagation()">
       <div class="flex items-center justify-between px-6 py-4 border-b border-neutral-800 text-ivory">
         <h3 id="vid-title" class="font-serif text-xl sm:text-2xl"></h3>
-        <button onclick="closeVideoModal()" class="swiss-label border border-neutral-700 px-3 py-1.5 hover:bg-maroon transition">Close ✕</button>
+        <button onclick="closeVideoModal()" class="swiss-label border border-neutral-700 px-3 py-1.5 hover:bg-maroon transition cursor-pointer">Close ✕</button>
       </div>
       <div class="aspect-video w-full bg-black">
         <iframe id="vid-frame" class="w-full h-full" src="" title="Wedding Film Player" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
@@ -717,10 +626,221 @@
 
   <!-- INTERACTIVE JAVASCRIPT -->
   <script>
-    // STEP 2: Replace with your studio WhatsApp number (91 + 10-digit mobile)
-    const STUDIO_WHATSAPP = '919876543210';
+    // =========================================================================
+    // 1. STUDIO CONFIGURATION (UPDATE THESE TWO VALUES BEFORE GOING LIVE)
+    // =========================================================================
+    const STUDIO_WHATSAPP = '919876543210'; // Format: 91 + 10-digit mobile number
+    const GOOGLE_SHEET_WEBHOOK_URL = 'YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE';
 
-    // Mobile Menu Toggle
+    // =========================================================================
+    // 2. PORTFOLIO STORIES DATABASE (ADD YOUR MULTIPLE PHOTOS PER STORY HERE)
+    // =========================================================================
+    const STORIES_DATA = [
+      {
+        id: 'rhea-siddharth',
+        number: '01',
+        category: 'wedding',
+        categoryLabel: 'WEDDING',
+        city: 'JAIPUR',
+        title: 'Rhea & Siddharth',
+        subtitle: 'Three-day heritage celebration',
+        location: 'Rambagh Palace, Jaipur',
+        format: 'Editorial Stills + 35mm Film',
+        description: 'Set against sandstone courtyards and rose-petal showers, Rhea and Siddharth’s three-day celebration blended regal Rajasthani grandeur with quiet, unscripted moments between families.',
+        cover: 'images/wedding-1.webp',
+        fallbackCover: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=80',
+        photos: [
+          { src: 'images/wedding-1.webp', fallback: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&q=85', caption: 'Bridal portrait in the morning courtyard light', span: 'md:col-span-2' },
+          { src: 'images/wedding-1-2.webp', fallback: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85', caption: 'First look before the pheras', span: '' },
+          { src: 'images/wedding-1-3.webp', fallback: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85', caption: 'Varmala under twilight fireworks', span: '' },
+          { src: 'images/wedding-1-4.webp', fallback: 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1200&q=85', caption: 'Quiet walk through the palace colonnade', span: 'md:col-span-2' }
+        ]
+      },
+      {
+        id: 'meera-kabir',
+        number: '02',
+        category: 'prewedding',
+        categoryLabel: 'PRE-WEDDING',
+        city: 'HAMPI',
+        title: 'Meera & Kabir',
+        subtitle: 'Golden hour architectural editorial',
+        location: 'Vittala Temple & Boulders, Hampi',
+        format: 'Medium Format Digital + Drone',
+        description: 'Shot across two sunrises among ancient granite monoliths and riverside ruins, this pre-wedding editorial was styled with structured linen and deep maroon silhouettes.',
+        cover: 'images/prewedding-1.webp',
+        fallbackCover: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80',
+        photos: [
+          { src: 'images/prewedding-1.webp', fallback: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=85', caption: 'Dawn light over the Hampi boulders', span: 'md:col-span-2' },
+          { src: 'images/prewedding-1-2.webp', fallback: 'https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=900&q=85', caption: 'Editorial frame along the stone steps', span: '' },
+          { src: 'images/prewedding-1-3.webp', fallback: 'https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=900&q=85', caption: 'Wind-swept golden hour portraits', span: '' }
+        ]
+      },
+      {
+        id: 'tara-dev',
+        number: '03',
+        category: 'engagement',
+        categoryLabel: 'ENGAGEMENT',
+        city: 'BENGALURU',
+        title: 'Tara & Dev',
+        subtitle: 'Candlelit courtyard ring ceremony',
+        location: 'Private Estate, Bengaluru',
+        format: 'Candid Documentary + Stills',
+        description: 'An intimate afternoon-to-evening engagement surrounded by sixty closest friends, warm string lights, handwritten toasts, and effortless laughter.',
+        cover: 'images/engagement-1.webp',
+        fallbackCover: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80',
+        photos: [
+          { src: 'images/engagement-1.webp', fallback: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1200&q=85', caption: 'The ring exchange under old rain trees', span: 'md:col-span-2' },
+          { src: 'images/engagement-1-2.webp', fallback: 'https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=900&q=85', caption: 'Details of heirloom rings & florals', span: '' },
+          { src: 'images/engagement-1-3.webp', fallback: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85', caption: 'Champagne toast with family', span: '' }
+        ]
+      },
+      {
+        id: 'nandini-arjun',
+        number: '04',
+        category: 'maternity',
+        categoryLabel: 'MATERNITY',
+        city: 'COORG',
+        title: 'Nandini & Arjun',
+        subtitle: 'Misty estate motherhood portraits',
+        location: 'Coffee Plantation Villa, Coorg',
+        format: 'Fine-Art Natural Light',
+        description: 'Quiet mornings wrapped in mist and soft natural window light, celebrating the final weeks before welcoming their first child.',
+        cover: 'images/maternity-1.webp',
+        fallbackCover: 'https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=900&q=80',
+        photos: [
+          { src: 'images/maternity-1.webp', fallback: 'https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=1200&q=85', caption: 'Morning stillness on the veranda', span: 'md:col-span-2' },
+          { src: 'images/maternity-1-2.webp', fallback: 'https://images.unsplash.com/photo-1555252333-9f8e92e65df9?auto=format&fit=crop&w=900&q=85', caption: 'Walking through the misty estate', span: '' },
+          { src: 'images/maternity-1-3.webp', fallback: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85', caption: 'Intimate black-and-white study', span: '' }
+        ]
+      },
+      {
+        id: 'diya-rohan',
+        number: '05',
+        category: 'wedding',
+        categoryLabel: 'WEDDING',
+        city: 'CHENNAI',
+        title: 'Diya & Rohan',
+        subtitle: 'Sacred dawn muhurtham & silk traditions',
+        location: 'ECR Beachfront Mandapam, Chennai',
+        format: 'Traditional + Editorial Documentary',
+        description: 'Kanjeevaram silks, temple bells at 5:30 AM, jasmine garlands, and waves crashing just beyond the mandapam.',
+        cover: 'images/wedding-2.webp',
+        fallbackCover: 'https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=900&q=80',
+        photos: [
+          { src: 'images/wedding-2.webp', fallback: 'https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1200&q=85', caption: 'Sacred muhurtham rituals at sunrise', span: 'md:col-span-2' },
+          { src: 'images/wedding-2-2.webp', fallback: 'https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=85', caption: 'Bridal jewellery & silk weave details', span: '' },
+          { src: 'images/wedding-2-3.webp', fallback: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=85', caption: 'Oonjal ceremony laughter', span: '' }
+        ]
+      },
+      {
+        id: 'kavya-nikhil',
+        number: '06',
+        category: 'prewedding',
+        categoryLabel: 'POST-WEDDING',
+        city: 'GOA',
+        title: 'Kavya & Nikhil',
+        subtitle: 'Slow-living coastal editorial after vows',
+        location: 'Fontainhas & Ashwem, Goa',
+        format: '35mm Film + Editorial Stills',
+        description: 'A relaxed post-wedding session wandering through heritage Latin Quarter lanes and empty coastal cliffs without wedding-day timelines.',
+        cover: 'images/postwedding-1.webp',
+        fallbackCover: 'https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=900&q=80',
+        photos: [
+          { src: 'images/postwedding-1.webp', fallback: 'https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=1200&q=85', caption: 'Sunset along the Arabian Sea', span: 'md:col-span-2' },
+          { src: 'images/postwedding-1-2.webp', fallback: 'https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=900&q=85', caption: 'Afternoon stroll in Fontainhas', span: '' },
+          { src: 'images/postwedding-1-3.webp', fallback: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85', caption: 'Candid coastal portraits', span: '' }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 3. RENDER PORTFOLIO GRID & FULL STORY PAGE VIEWER
+    // =========================================================================
+    const portfolioGrid = document.getElementById('portfolio-grid');
+    let currentStoryIndex = 0;
+
+    function renderPortfolioCards() {
+      portfolioGrid.innerHTML = STORIES_DATA.map((story, idx) => {
+        const borderRightClass = (idx % 3 !== 2) ? 'lg:border-r' : '';
+        const mdBorderRightClass = (idx % 2 === 0) ? 'md:border-r' : 'md:border-r-0';
+        return `
+          <article data-category="${story.category}" onclick="openStoryPage(${idx})"
+            class="portfolio-item cursor-pointer group border-b ${mdBorderRightClass} ${borderRightClass} border-gridline p-6 sm:p-8 flex flex-col justify-between bg-ivory hover:bg-ivory-alt/60 transition">
+            <div>
+              <div class="flex justify-between items-center mb-4">
+                <span class="swiss-label text-maroon">${story.number} • ${story.categoryLabel}</span>
+                <span class="swiss-label text-neutral-400">${story.city}</span>
+              </div>
+              <div class="aspect-[4/5] overflow-hidden bg-neutral-200 relative">
+                <img src="${story.cover}" onerror="this.src='${story.fallbackCover}'" alt="${story.title}" class="w-full h-full object-cover img-zoom" loading="lazy" />
+                <div class="absolute bottom-3 right-3 bg-ivory/90 backdrop-blur-sm px-2.5 py-1 border border-gridline">
+                  <span class="swiss-label text-[9px] text-charcoal">${story.photos.length} FRAMES</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-5 pt-4 border-t border-gridline flex items-center justify-between">
+              <div>
+                <h3 class="font-serif text-2xl text-charcoal">${story.title}</h3>
+                <p class="text-xs text-neutral-500 mt-0.5">${story.subtitle}</p>
+              </div>
+              <span class="swiss-label text-maroon group-hover:translate-x-1 transition">Open Story ↗</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+    renderPortfolioCards();
+
+    function openStoryPage(index) {
+      currentStoryIndex = index;
+      const story = STORIES_DATA[index];
+      document.getElementById('sp-tag').textContent = `STORY ${story.number} / ${story.categoryLabel}`;
+      document.getElementById('sp-meta').textContent = `${story.number} • ${story.categoryLabel} ARCHIVE`;
+      document.getElementById('sp-title').textContent = story.title;
+      document.getElementById('sp-desc').textContent = story.description;
+      document.getElementById('sp-location').textContent = story.location;
+      document.getElementById('sp-format').textContent = story.format;
+
+      const galleryEl = document.getElementById('sp-gallery');
+      galleryEl.innerHTML = story.photos.map((photo, pIdx) => `
+        <figure class="${photo.span || ''} bg-ivory-alt border border-gridline p-3 sm:p-4">
+          <div class="overflow-hidden bg-neutral-200">
+            <img src="${photo.src}" onerror="this.src='${photo.fallback}'" alt="${photo.caption}" class="w-full h-auto object-cover" loading="lazy" />
+          </div>
+          <figcaption class="mt-3 flex items-center justify-between text-xs text-neutral-500">
+            <span>${photo.caption}</span>
+            <span class="swiss-label text-[9px] text-maroon">FIG. 0${pIdx + 1}</span>
+          </figcaption>
+        </figure>
+      `).join('');
+
+      const modal = document.getElementById('story-page-modal');
+      modal.classList.remove('hidden');
+      modal.scrollTop = 0;
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeStoryPage() {
+      document.getElementById('story-page-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function navigateStory(step) {
+      const nextIndex = (currentStoryIndex + step + STORIES_DATA.length) % STORIES_DATA.length;
+      openStoryPage(nextIndex);
+    }
+
+    // Close modals with Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeStoryPage();
+        closeVideoModal();
+      }
+    });
+
+    // =========================================================================
+    // 4. CATEGORY FILTERING & MOBILE MENU
+    // =========================================================================
     const menuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
@@ -728,10 +848,7 @@
       link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
     });
 
-    // Portfolio Category Filtering
     const filterBtns = document.querySelectorAll('.filter-btn');
-    const portfolioItems = document.querySelectorAll('.portfolio-item');
-
     filterBtns.forEach(btn => {
       btn.addEventListener('click', () => {
         filterBtns.forEach(b => {
@@ -742,7 +859,7 @@
         btn.classList.remove('bg-transparent', 'text-charcoal', 'border-gridline');
 
         const filter = btn.getAttribute('data-filter');
-        portfolioItems.forEach(item => {
+        document.querySelectorAll('.portfolio-item').forEach(item => {
           if (filter === 'all' || item.getAttribute('data-category') === filter) {
             item.classList.remove('hidden');
           } else {
@@ -752,18 +869,7 @@
       });
     });
 
-    // Lightbox Controls
-    function openLightbox(title, subtitle, imgUrl) {
-      document.getElementById('lb-title').textContent = title;
-      document.getElementById('lb-sub').textContent = subtitle;
-      document.getElementById('lb-img').src = imgUrl;
-      document.getElementById('lightbox').classList.remove('hidden');
-    }
-    function closeLightbox() {
-      document.getElementById('lightbox').classList.add('hidden');
-    }
-
-    // Video Modal Controls
+    // Video Cinema Modal
     function openVideoModal(title, embedUrl) {
       document.getElementById('vid-title').textContent = title;
       document.getElementById('vid-frame').src = embedUrl;
@@ -774,49 +880,55 @@
       document.getElementById('video-modal').classList.add('hidden');
     }
 
-    // Live Web3Forms AJAX Submission
+    // =========================================================================
+    // 5. GOOGLE SHEETS + EMAIL NOTIFICATION SUBMISSION
+    // =========================================================================
     const leadForm = document.getElementById('lead-form');
     const formStatus = document.getElementById('form-status');
     const submitBtn = document.getElementById('submit-btn');
 
     leadForm.addEventListener('submit', async function(e) {
       e.preventDefault();
-      const formData = new FormData(leadForm);
-      const accessKey = formData.get('access_key');
 
-      if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY_HERE') {
+      if (!GOOGLE_SHEET_WEBHOOK_URL || GOOGLE_SHEET_WEBHOOK_URL === 'YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE') {
         formStatus.classList.remove('hidden');
-        formStatus.innerHTML = '<strong>Setup Note:</strong> Add your free Web3Forms Access Key in <code>index.html</code> to activate direct email alerts, or click <strong>Chat on WhatsApp</strong>.';
+        formStatus.innerHTML = '<strong>Setup Pending:</strong> Paste your Google Apps Script Web App URL into <code>GOOGLE_SHEET_WEBHOOK_URL</code> in <code>index.html</code>, or click <strong>Chat on WhatsApp</strong>.';
         return;
       }
 
       submitBtn.textContent = 'Sending Inquiry...';
       submitBtn.disabled = true;
 
+      const payload = {
+        timestamp: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }),
+        coupleName: document.getElementById('coupleName').value,
+        phone: document.getElementById('phone').value,
+        eventType: document.getElementById('eventType').value,
+        eventDate: document.getElementById('eventDate').value,
+        location: document.getElementById('location').value,
+        notes: document.getElementById('notes').value
+      };
+
       try {
-        const response = await fetch('https://api.web3forms.com/submit', {
+        await fetch(GOOGLE_SHEET_WEBHOOK_URL, {
           method: 'POST',
-          body: formData
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
         });
-        const result = await response.json();
 
         formStatus.classList.remove('hidden');
-        if (result.success) {
-          formStatus.innerHTML = '<p class="font-semibold">Thank you! Your inquiry has been received by The Wedding Gossip.</p><p class="text-neutral-600 mt-1">Our senior producer will connect with you on WhatsApp/Email within 4 hours with our lookbook and availability.</p>';
-          leadForm.reset();
-        } else {
-          formStatus.innerHTML = 'Something went wrong. Please click <strong>Chat on WhatsApp</strong> for an instant response.';
-        }
+        formStatus.innerHTML = '<p class="font-semibold">Thank you! Your inquiry has been logged with The Wedding Gossip.</p><p class="text-neutral-600 mt-1">Our senior producer has been notified and will reach out on WhatsApp within 4 hours.</p>';
+        leadForm.reset();
       } catch (err) {
         formStatus.classList.remove('hidden');
-        formStatus.innerHTML = 'Network error. Please use <strong>Chat on WhatsApp</strong> to reach us directly.';
+        formStatus.innerHTML = 'Connection error. Please click <strong>Chat on WhatsApp</strong> to reach us immediately.';
       } finally {
         submitBtn.textContent = 'Send Inquiry & Get Packages ↗';
         submitBtn.disabled = false;
       }
     });
 
-    // Direct WhatsApp Inquiry
     function sendViaWhatsApp() {
       const name = document.getElementById('coupleName').value || 'a couple';
       const eventType = document.getElementById('eventType').value;
